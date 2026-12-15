@@ -1,8 +1,10 @@
 # Changelog
 
-## 9.8.11 - 2026-12-15 (pending release)
+## 9.8.11 - 2026-12-15
 
 - Require EadTraining 9.8.11 (2026121500) to inherit the corrected login JavaScript initialization for WebAuthn MFA and the editor request validation fixes.
+
+**Comparison:** [9.8.10...9.8.11](https://github.com/EduardoKrausME/moodle-theme_eadflix/compare/9.8.10...9.8.11)
 
 ## 9.8.10 - 2026-11-21
 
