@@ -1,5 +1,9 @@
 # Changelog
 
+## 9.8.11 - 2026-12-15 (pending release)
+
+- Require EadTraining 9.8.11 (2026121500) to inherit the corrected login JavaScript initialization for WebAuthn MFA and the editor request validation fixes.
+
 ## 9.8.10 - 2026-11-21
 
 - Updated plugin release metadata and added repository security documentation; no runtime code changes.

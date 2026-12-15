@@ -25,11 +25,11 @@
 
 defined('MOODLE_INTERNAL') || die;
 
-$plugin->version = 2026112000;
-$plugin->release = "9.8.10";
+$plugin->version = 2026121500;
+$plugin->release = "9.8.11";
 $plugin->requires = 2024042200;
 $plugin->maturity = MATURITY_STABLE;
 $plugin->component = "theme_eadflix";
 $plugin->dependencies = [
-    "theme_eadtraining" => 2026012502,
+    "theme_eadtraining" => 2026121500,
 ];
